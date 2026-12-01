@@ -4,6 +4,29 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -16,
+      "id": "hb2JkO_NFtw",
+      "title": "Walking the Beach with You",
+      "details": "A tender, guitar-driven love song about walking barefoot together along the beach at sunset. Waves around their ankles, fingers intertwined, the sky turning gold, red and violet, and soaring melodic guitar beneath a gentle watercolour story.",
+      "collections": [
+        "reflection",
+        "stories"
+      ],
+      "genres": [
+        "rock"
+      ],
+      "moods": [
+        "heartfelt",
+        "reflective",
+        "atmospheric"
+      ],
+      "releaseDate": "2026-12-01",
+      "releaseOrder": -20,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -15,
       "id": "l3gq3zOLQv8",
       "title": "A Little Less of Me",
