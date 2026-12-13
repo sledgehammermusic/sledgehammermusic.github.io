@@ -4,6 +4,54 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -22,
+      "id": "j8CNorumUEI",
+      "title": "The Music Takes Me Away",
+      "details": "An atmospheric melodic rock song about finding refuge in music, escaping the walls of an empty room, and imagining someone who sees and understands the person beneath the smile. Warm acoustic textures, expressive electric guitar and a bittersweet return to silence.",
+      "collections": [
+        "reflection",
+        "stories",
+        "burnout"
+      ],
+      "genres": [
+        "rock"
+      ],
+      "moods": [
+        "reflective",
+        "heartfelt",
+        "atmospheric"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseOrder": -26,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
+      "order": -21,
+      "id": "luj8VvwVLEY",
+      "title": "Nuit Filtée",
+      "details": "A smooth, guitar-driven French-house instrumental made for Carina, inspired by music she enjoys while driving. Moonlit roads, rain-streaked windows, riverside towns and glowing reflections form a watercolour night journey.",
+      "collections": [
+        "dreams",
+        "stories"
+      ],
+      "genres": [
+        "deep-house",
+        "ambient-instrumental"
+      ],
+      "moods": [
+        "dreamlike",
+        "atmospheric",
+        "reflective"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseOrder": -25,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -19,
       "id": "ePYkWsDXJKg",
       "title": "Mein Mann, der kann!",
