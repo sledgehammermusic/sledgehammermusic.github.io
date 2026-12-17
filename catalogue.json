@@ -4,6 +4,28 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -25,
+      "id": "eXzpe422344",
+      "title": "Urlaub am Ende der Welt | Antarktis-Expedition | Atmospheric Progressive Metal",
+      "details": "Ein deutschsprachiger Song über eine Antarktis-Expedition, inspiriert von Flannas Reise. Die Drake-Passage, Schneestürme, Wale und Pinguine begleiten die Fahrt ans Ende der Welt.",
+      "collections": [
+        "stories",
+        "tscherman"
+      ],
+      "genres": [
+        "progressive-rock"
+      ],
+      "moods": [
+        "atmospheric",
+        "dramatic"
+      ],
+      "releaseDate": "2026-12-17",
+      "releaseOrder": -29,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -24,
       "id": "3zk4Im-dKk4",
       "title": "Is There a Love Like That?",
