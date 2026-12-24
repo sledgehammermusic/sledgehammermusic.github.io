@@ -28,7 +28,7 @@ const url=new URL("https://tally.so/"+path+"/"+formId);
 url.searchParams.set("song_id",id);
 url.searchParams.set("song_title",title);
 url.searchParams.set("vote_prefill",vote);
-if(path==="embed"){url.searchParams.set("hideTitle","1");url.searchParams.set("transparentBackground","1");}
+if(path==="embed"){url.searchParams.set("hideTitle","1");}
 return url.href;
 }
 let dlg=null,frame=null,dlgTitle=null,external=null,lastTrigger=null;
