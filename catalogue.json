@@ -4,6 +4,30 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -27,
+      "id": "Be_aGepg178",
+      "title": "Wish You Were Here",
+      "details": "In Call Me, she keeps saving a seat. Across the valley, he’s doing the same. From golden wheat fields to a city waking to the sound of bells, he keeps turning to say “Look at that!” and wishing someone were there to share it. A male voice answers Call Me in this companion electronic pop song.",
+      "collections": [
+        "reflection",
+        "dreams"
+      ],
+      "genres": [
+        "pop",
+        "electronic"
+      ],
+      "moods": [
+        "heartfelt",
+        "reflective",
+        "atmospheric"
+      ],
+      "releaseDate": "2026-12-27",
+      "releaseOrder": -31,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -26,
       "id": "uXHP7gWFs7k",
       "title": "Call Me",
