@@ -4,6 +4,30 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -26,
+      "id": "uXHP7gWFs7k",
+      "title": "Call Me",
+      "details": "A mountain view, a little café, a joke on a late-night drive. She keeps saving a seat for someone she may not even have met yet. Call Me is an electronic pop song about longing for that special person who makes those moments mean something simply by being there to share them.",
+      "collections": [
+        "reflection",
+        "dreams"
+      ],
+      "genres": [
+        "pop",
+        "electronic"
+      ],
+      "moods": [
+        "heartfelt",
+        "reflective",
+        "atmospheric"
+      ],
+      "releaseDate": "2026-12-27",
+      "releaseOrder": -30,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -25,
       "id": "eXzpe422344",
       "title": "Urlaub am Ende der Welt | Antarktis-Expedition | Atmospheric Progressive Metal",
