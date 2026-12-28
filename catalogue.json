@@ -167,7 +167,7 @@
     },
     {
       "order": -19,
-      "id": "ePYkWsDXJKg",
+      "id": "ruNShkkUlCQ",
       "title": "Mein Mann, der kann!",
       "details": "Ein humorvolles, liebevolles deutschsprachiges French-House-Lied über den Ehealltag: Kaffee nach der Arbeit, Käsebrote, Reparaturen, kleine Aufmerksamkeiten und ein großes Herz. Mit warmen Aquarellillustrationen.",
       "collections": [
@@ -186,13 +186,13 @@
       ],
       "releaseDate": "2026-12-13",
       "releaseOrder": -23,
-      "review": true,
+      "review": false,
       "hidden": false,
-      "classification": "title-link-pairing-unverified"
+      "classification": "confirmed-title"
     },
     {
       "order": -20,
-      "id": "ruNShkkUlCQ",
+      "id": "ePYkWsDXJKg",
       "title": "I Love My Man",
       "details": "An affectionate English-language French-house song written by Carina about her husband, celebrating coffee after work, cheese sandwiches, home cooking, household repairs and the funny, imperfect moments of married life. Illustrated with crisp watercolour scenes.",
       "collections": [
@@ -210,9 +210,9 @@
       ],
       "releaseDate": "2026-12-13",
       "releaseOrder": -24,
-      "review": true,
+      "review": false,
       "hidden": false,
-      "classification": "title-link-pairing-unverified"
+      "classification": "confirmed-title"
     },
     {
       "order": -18,
