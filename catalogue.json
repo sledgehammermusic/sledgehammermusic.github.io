@@ -4,6 +4,29 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -28,
+      "id": "seDlNI1EnT4",
+      "title": "Five Blue Ticks",
+      "details": "There's nothing quite like the warm glow of looking back at last year's New Year's resolutions and realising you achieved every single one of them. Five out of five. A clean sweep. Granted, I couldn't manage a single one without a bit of creative cheating with a blue ballpoint pen: house became houseplant, 10 km became 0.10 km, get fit became get fat, meditate became medicate, and stocks became socks. A tongue-in-cheek comedy song with electric guitar licks and a solo. Five blue ticks before two in the morning is still five blue ticks. Technically.",
+      "collections": [
+        "humour",
+        "snapshots",
+        "stories"
+      ],
+      "genres": [
+        "rock"
+      ],
+      "moods": [
+        "humorous",
+        "uplifting"
+      ],
+      "releaseDate": "2026-12-31",
+      "releaseOrder": -32,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -27,
       "id": "Be_aGepg178",
       "title": "Wish You Were Here",
