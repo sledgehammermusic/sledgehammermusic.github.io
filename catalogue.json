@@ -4,6 +4,30 @@
   "notes": "79 videos matched the public-only playlist export. Positions 65,66,81,83 are deleted by uploader; position 56 was excluded by availability=public. These five are preserved as hidden records for possible future review. Three confirmed German-language songs are grouped as Tscherman Songs; further songs can be assigned as identified. Genre and mood labels are preliminary, derived from published titles/descriptions; unconfirmed audio genre is deliberately left blank. releaseOrder is playlist order (lower is presumed newer), not independently verified upload dates; when new videos are added give them a lower releaseOrder than existing entries.",
   "tracks": [
     {
+      "order": -29,
+      "id": "Kbb-nyWMQbw",
+      "title": "Who We Held",
+      "details": "It doesn't take long for the days to start blurring together — clocks spinning, bills piling up on the table, the same old rhythm on repeat. Somewhere along the way you catch yourself missing the quiet, and missing the laughter. Who We Held is a reflective, heartfelt ballad with an electric guitar solo on the burgundy Maton: a quiet look at the things we spend our lives chasing and stacking up, only to leave them behind. What travels further, and what actually lasts, is the time we gave away, the words we spoke, the people we held, the lives we touched, and the hearts we filled. A bittersweet watercolour video follows an older couple and their family across the years.",
+      "collections": [
+        "reflection",
+        "stories",
+        "snapshots"
+      ],
+      "genres": [
+        "rock"
+      ],
+      "moods": [
+        "reflective",
+        "heartfelt",
+        "atmospheric"
+      ],
+      "releaseDate": "2027-01-01",
+      "releaseOrder": -33,
+      "review": false,
+      "hidden": false,
+      "classification": "confirmed-title"
+    },
+    {
       "order": -28,
       "id": "seDlNI1EnT4",
       "title": "Five Blue Ticks",
